@@ -1,0 +1,107 @@
+.addForm {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  margin-bottom: 14px;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.input,
+.select,
+.button {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.button {
+  background: #047857;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  opacity: 0.92;
+}
+
+.secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.formError {
+  color: #dc2626;
+  font-size: 14px;
+}
+.addForm {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.addForm h2 {
+  margin-bottom: 14px;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.form input,
+.form select,
+.form button {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.primaryButton {
+  background: #047857;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.primaryButton:hover {
+  opacity: 0.92;
+}
+
+.secondaryButton {
+  background: #e5e7eb;
+  color: #111827;
+  border: none;
+  cursor: pointer;
+}
+
+.secondaryButton:hover {
+  opacity: 0.92;
+}
+
+.formError {
+  color: #dc2626;
+  font-size: 14px;
+}

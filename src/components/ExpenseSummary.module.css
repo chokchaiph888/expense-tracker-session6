@@ -1,0 +1,85 @@
+.summary {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  margin-bottom: 14px;
+}
+
+.totalAmount {
+  font-size: 32px;
+  font-weight: bold;
+  color: #047857;
+}
+
+.muted {
+  color: #6b7280;
+}
+
+.budgetBox {
+  margin-top: 18px;
+}
+
+.budgetLabel {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.input {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.progressTrack,
+.barTrack {
+  width: 100%;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progressTrack {
+  height: 10px;
+  margin-top: 8px;
+}
+
+.progressFill {
+  display: block;
+  height: 100%;
+  background: #047857;
+}
+
+.chart {
+  margin-top: 20px;
+}
+
+.chartTitle {
+  margin-bottom: 10px;
+}
+
+.chartRow + .chartRow {
+  margin-top: 10px;
+}
+
+.chartHead {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.barTrack {
+  height: 8px;
+}
+
+.barFill {
+  display: block;
+  height: 100%;
+  background: #10b981;
+}
